@@ -101,11 +101,17 @@ export function saveState(state) {
 // ---------- market data ----------
 /** Daily closes of the index, oldest first: [{ date: 'YYYY-MM-DD', close }] */
 export async function fetchCloses() {
-  if (process.env.MOCK_CLOSES) return JSON.parse(readFileSync(process.env.MOCK_CLOSES, 'utf8'));
+  if (process.env.MOCK_CLOSES) return finalOnly(JSON.parse(readFileSync(process.env.MOCK_CLOSES, 'utf8')));
   const errors = [];
-  try { return await fromYahoo(); } catch (e) { errors.push(`yahoo: ${e.message}`); }
-  try { return await fromStooq(); } catch (e) { errors.push(`stooq: ${e.message}`); }
+  try { return finalOnly(await fromYahoo()); } catch (e) { errors.push(`yahoo: ${e.message}`); }
+  try { return finalOnly(await fromStooq()); } catch (e) { errors.push(`stooq: ${e.message}`); }
   throw new Error(`no market data (${errors.join('; ')})`);
+}
+
+// during the session the feed carries today's live price: keep only finished sessions
+function finalOnly(rows) {
+  const today = etToday();
+  return rows.filter((r) => r.date < today || (r.date === today && reached(today, SETTLE)));
 }
 
 async function fromYahoo() {
