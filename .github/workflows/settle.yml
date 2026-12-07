@@ -1,0 +1,39 @@
+name: Settle round
+
+on:
+  schedule:
+    - cron: '35 13,14 * * 1-5'   # lock just after the 9:30 AM ET bell (EDT / EST)
+    - cron: '25 21 * * 1-5'      # score after the 4:00 PM ET close
+    - cron: '25 23 * * 1-5'      # backup, in case data was late
+  workflow_dispatch:
+    inputs:
+      render_only:
+        description: 'Only re-render README and SVGs'
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: market-call-state
+  cancel-in-progress: false
+
+jobs:
+  settle:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Lock, score, open next round
+        run: node scripts/settle.mjs ${{ inputs.render_only && '--render' || '' }}
+      - name: Commit
+        run: |
+          git config user.name "market-call-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A data assets README.md
+          git diff --cached --quiet && exit 0
+          git commit -m "Market round update"
+          for i in 1 2 3; do git pull --rebase && git push && break; sleep 5; done
