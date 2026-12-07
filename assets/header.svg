@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="220" viewBox="0 0 900 220" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="14">
+  <rect width="900" height="220" rx="12" fill="#0b0d10" stroke="#232a33"/>
+  <rect width="900" height="34" rx="12" fill="#11151a"/>
+  <rect y="22" width="900" height="12" fill="#11151a"/>
+  <circle cx="22" cy="17" r="5.5" fill="#ff5f57"/><circle cx="40" cy="17" r="5.5" fill="#febc2e"/><circle cx="58" cy="17" r="5.5" fill="#28c840"/>
+  <text x="450" y="22" text-anchor="middle" fill="#8b949e" font-size="12">zeroxuchiha@github: ~/market-regime-radar</text>
+  <text x="872" y="22" text-anchor="end" fill="#ffb000" font-size="12" font-weight="700">MRR ◆ LIVE</text>
+  
+    <clipPath id="c0"><rect x="28" y="62" height="22" width="0">
+      <animate attributeName="width" from="0" to="72.8" begin="0.00s" dur="0.40s" fill="freeze"/>
+    </rect></clipPath>
+    <text x="30" y="78" fill="#ffb000" clip-path="url(#c0)">$ whoami</text>
+    <clipPath id="c1"><rect x="28" y="86" height="22" width="0">
+      <animate attributeName="width" from="0" to="468.4" begin="0.90s" dur="1.55s" fill="freeze"/>
+    </rect></clipPath>
+    <text x="30" y="102" fill="#e6e6e6" clip-path="url(#c1)">Pierre-Carl Gagnon · software developer · Varennes, QC</text>
+    <clipPath id="c2"><rect x="28" y="110" height="22" width="0">
+      <animate attributeName="width" from="0" to="133" begin="1.80s" dur="0.57s" fill="freeze"/>
+    </rect></clipPath>
+    <text x="30" y="126" fill="#ffb000" clip-path="url(#c2)">$ cat focus.txt</text>
+    <clipPath id="c3"><rect x="28" y="134" height="22" width="0">
+      <animate attributeName="width" from="0" to="588.8" begin="2.70s" dur="1.90s" fill="freeze"/>
+    </rect></clipPath>
+    <text x="30" y="150" fill="#e6e6e6" clip-path="url(#c3)">data pipelines · AI tooling · full-stack apps · quantitative finance</text>
+    <clipPath id="c4"><rect x="28" y="158" height="22" width="0">
+      <animate attributeName="width" from="0" to="201.79999999999998" begin="3.60s" dur="0.78s" fill="freeze"/>
+    </rect></clipPath>
+    <text x="30" y="174" fill="#ffb000" clip-path="url(#c4)">$ ./market-call --today</text>
+  <rect x="233.79999999999998" y="186" width="9" height="17" fill="#ffb000" opacity="0">
+    <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.01;0.5;0.51" dur="1s" begin="4.20s" repeatCount="indefinite"/>
+  </rect>
+</svg>
