@@ -1,12 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="900" height="270" viewBox="0 0 900 270" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="14">
   <rect width="900" height="270" rx="12" fill="#0b0d10" stroke="#232a33"/>
   <text x="30" y="40" fill="#ffb000" font-size="12" font-weight="700" letter-spacing="2">TODAY'S CALL · NASDAQ 100 (NDX)</text>
-  <text x="30" y="72" fill="#e6e6e6" font-size="22" font-weight="700">Thu, Dec 10, 2026</text>
+  <text x="30" y="72" fill="#e6e6e6" font-size="22" font-weight="700">Fri, Dec 11, 2026</text>
   <text x="30" y="98" fill="#e6e6e6">Higher or lower than the previous close?</text>
   <text x="30" y="132" fill="#8b949e">last close</text>
-       <text x="140" y="132" fill="#e6e6e6" font-weight="700">26,852.44</text>
-       <text x="250" y="132" fill="#2ecc71" font-weight="700">▲ +0.60%</text>
-       <text x="30" y="154" fill="#8b949e" font-size="12">Wed, Dec 9, 2026</text>
+       <text x="140" y="132" fill="#e6e6e6" font-weight="700">25,980.12</text>
+       <text x="250" y="132" fill="#ff5c5c" font-weight="700">▼ -3.25%</text>
+       <text x="30" y="154" fill="#8b949e" font-size="12">Thu, Dec 10, 2026</text>
   <g>
     <circle cx="36" cy="178" r="5" fill="#2ecc71">
       <animate attributeName="opacity" values="1;0.25;1" dur="1.4s" repeatCount="indefinite"/>
@@ -18,19 +18,19 @@
     <defs><linearGradient id="fill" x1="0" y1="0" x2="0" y2="1">
       <stop offset="0" stop-color="#ff5c5c" stop-opacity="0.28"/><stop offset="1" stop-color="#ff5c5c" stop-opacity="0"/>
     </linearGradient></defs>
-    <path d="M530.0,70.0 L541.4,78.2 L552.8,98.4 L564.1,106.2 L575.5,102.4 L586.9,97.3 L598.3,133.2 L609.7,126.1 L621.0,107.8 L632.4,111.2 L643.8,98.6 L655.2,100.3 L666.6,107.1 L677.9,121.9 L689.3,125.8 L700.7,123.6 L712.1,135.5 L723.4,165.0 L734.8,130.9 L746.2,141.5 L757.6,144.8 L769.0,131.3 L780.3,124.6 L791.7,115.5 L803.1,118.6 L814.5,113.7 L825.9,127.9 L837.2,136.7 L848.6,132.0 L860.0,128.8 L860.0,172 L530,172 Z" fill="url(#fill)" opacity="0">
+    <path d="M530.0,70.0 L541.4,92.1 L552.8,100.7 L564.1,96.5 L575.5,91.0 L586.9,130.2 L598.3,122.4 L609.7,102.5 L621.0,106.1 L632.4,92.3 L643.8,94.2 L655.2,101.7 L666.6,117.9 L677.9,122.1 L689.3,119.7 L700.7,132.7 L712.1,165.0 L723.4,127.7 L734.8,139.3 L746.2,142.9 L757.6,128.1 L769.0,120.8 L780.3,110.8 L791.7,114.2 L803.1,108.9 L814.5,124.5 L825.9,134.0 L837.2,128.9 L848.6,125.4 L860.0,144.3 L860.0,172 L530,172 Z" fill="url(#fill)" opacity="0">
       <animate attributeName="opacity" from="0" to="1" begin="1.4s" dur="0.8s" fill="freeze"/>
     </path>
-    <path d="M530.0,70.0 L541.4,78.2 L552.8,98.4 L564.1,106.2 L575.5,102.4 L586.9,97.3 L598.3,133.2 L609.7,126.1 L621.0,107.8 L632.4,111.2 L643.8,98.6 L655.2,100.3 L666.6,107.1 L677.9,121.9 L689.3,125.8 L700.7,123.6 L712.1,135.5 L723.4,165.0 L734.8,130.9 L746.2,141.5 L757.6,144.8 L769.0,131.3 L780.3,124.6 L791.7,115.5 L803.1,118.6 L814.5,113.7 L825.9,127.9 L837.2,136.7 L848.6,132.0 L860.0,128.8" fill="none" stroke="#ff5c5c" stroke-width="2.2" stroke-linejoin="round" stroke-dasharray="1400" stroke-dashoffset="1400">
+    <path d="M530.0,70.0 L541.4,92.1 L552.8,100.7 L564.1,96.5 L575.5,91.0 L586.9,130.2 L598.3,122.4 L609.7,102.5 L621.0,106.1 L632.4,92.3 L643.8,94.2 L655.2,101.7 L666.6,117.9 L677.9,122.1 L689.3,119.7 L700.7,132.7 L712.1,165.0 L723.4,127.7 L734.8,139.3 L746.2,142.9 L757.6,128.1 L769.0,120.8 L780.3,110.8 L791.7,114.2 L803.1,108.9 L814.5,124.5 L825.9,134.0 L837.2,128.9 L848.6,125.4 L860.0,144.3" fill="none" stroke="#ff5c5c" stroke-width="2.2" stroke-linejoin="round" stroke-dasharray="1400" stroke-dashoffset="1400">
       <animate attributeName="stroke-dashoffset" from="1400" to="0" dur="1.6s" fill="freeze"/>
     </path>
-    <circle cx="860.0" cy="128.8" r="4" fill="#ff5c5c"/>
-    <circle cx="860.0" cy="128.8" r="4" fill="none" stroke="#ff5c5c">
+    <circle cx="860.0" cy="144.3" r="4" fill="#ff5c5c"/>
+    <circle cx="860.0" cy="144.3" r="4" fill="none" stroke="#ff5c5c">
       <animate attributeName="r" values="4;13" dur="1.6s" repeatCount="indefinite"/>
       <animate attributeName="opacity" values="0.9;0" dur="1.6s" repeatCount="indefinite"/>
     </circle>
-    <text x="530" y="188" fill="#8b949e" font-size="11">2026-10-28</text>
-    <text x="860" y="188" text-anchor="end" fill="#8b949e" font-size="11">2026-12-09</text>
+    <text x="530" y="188" fill="#8b949e" font-size="11">2026-10-29</text>
+    <text x="860" y="188" text-anchor="end" fill="#8b949e" font-size="11">2026-12-10</text>
     <text x="860" y="58" text-anchor="end" fill="#8b949e" font-size="11">30 sessions</text>
   <text x="30" y="214" fill="#2ecc71" font-size="12" font-weight="700">▲ HIGHER 0</text>
   <text x="870" y="214" text-anchor="end" fill="#ff5c5c" font-size="12" font-weight="700">0 LOWER ▼</text>
@@ -38,5 +38,5 @@
   <rect x="30" y="222" width="0" height="8" rx="4" fill="#232a33">
     <animate attributeName="width" from="0" to="420" dur="1.2s" fill="freeze"/>
   </rect>
-  <text x="30" y="250" fill="#8b949e" font-size="12">last round 2026-12-09: NDX ▲ +0.60% · 0/0 called it</text>
+  <text x="30" y="250" fill="#8b949e" font-size="12">last round 2026-12-10: NDX ▼ -3.25% · 0/0 called it</text>
 </svg>
