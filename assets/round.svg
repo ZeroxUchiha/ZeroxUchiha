@@ -1,17 +1,17 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="900" height="270" viewBox="0 0 900 270" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="14">
   <rect width="900" height="270" rx="12" fill="#0b0d10" stroke="#232a33"/>
   <text x="30" y="40" fill="#ffb000" font-size="12" font-weight="700" letter-spacing="2">TODAY'S CALL · NASDAQ 100 (NDX)</text>
-  <text x="30" y="72" fill="#e6e6e6" font-size="22" font-weight="700">Tue, Dec 15, 2026</text>
+  <text x="30" y="72" fill="#e6e6e6" font-size="22" font-weight="700">Wed, Dec 16, 2026</text>
   <text x="30" y="98" fill="#e6e6e6">Higher or lower than the previous close?</text>
   <text x="30" y="132" fill="#8b949e">last close</text>
        <text x="140" y="132" fill="#e6e6e6" font-weight="700">25,951.63</text>
        <text x="250" y="132" fill="#ff5c5c" font-weight="700">▼ -1.37%</text>
        <text x="30" y="154" fill="#8b949e" font-size="12">Mon, Dec 14, 2026</text>
   <g>
-    <circle cx="36" cy="178" r="5" fill="#ffb000">
+    <circle cx="36" cy="178" r="5" fill="#2ecc71">
       <animate attributeName="opacity" values="1;0.25;1" dur="1.4s" repeatCount="indefinite"/>
     </circle>
-    <text x="50" y="183" fill="#ffb000" font-size="13" font-weight="700">LOCKED · scoring after the 4:00 PM ET close</text>
+    <text x="50" y="183" fill="#2ecc71" font-size="13" font-weight="700">OPEN · calls lock at 9:30 AM ET</text>
   </g>
   <rect x="520" y="48" width="350" height="148" rx="8" fill="#11151a" stroke="#232a33"/>
   
