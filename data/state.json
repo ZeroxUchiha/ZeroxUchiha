@@ -1,7 +1,7 @@
 {
   "round": {
     "date": "2026-12-22",
-    "status": "open",
+    "status": "locked",
     "calls": {}
   },
   "history": [
@@ -219,5 +219,5 @@
       "close": 27897.92
     }
   ],
-  "updated": "2026-12-21T21:49:04.504Z"
+  "updated": "2026-12-22T20:00:14.998Z"
 }
