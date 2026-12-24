@@ -8,10 +8,10 @@
        <text x="250" y="132" fill="#2ecc71" font-weight="700">▲ +1.22%</text>
        <text x="30" y="154" fill="#8b949e" font-size="12">Wed, Dec 23, 2026</text>
   <g>
-    <circle cx="36" cy="178" r="5" fill="#2ecc71">
+    <circle cx="36" cy="178" r="5" fill="#ffb000">
       <animate attributeName="opacity" values="1;0.25;1" dur="1.4s" repeatCount="indefinite"/>
     </circle>
-    <text x="50" y="183" fill="#2ecc71" font-size="13" font-weight="700">OPEN · calls lock at 9:30 AM ET</text>
+    <text x="50" y="183" fill="#ffb000" font-size="13" font-weight="700">LOCKED · scoring after the 4:00 PM ET close</text>
   </g>
   <rect x="520" y="48" width="350" height="148" rx="8" fill="#11151a" stroke="#232a33"/>
   
